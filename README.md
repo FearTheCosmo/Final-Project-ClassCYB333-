@@ -1,9 +1,9 @@
 ## Auto-Suspicious-File-Hash-Checker
 #This is a repo for my final project in class CYB333.
 
-The Auto Suspicious File Hash Checker is a simple Python-based File Integrity Monitoring, or FIM, tool. The purpose of this project is to automate the process of generating SHA-256 file hashes and comparing them against a stored baseline. This can help identify new, modified, or missing files in a monitored directory.
+Auto Suspicious File Hash Checker is a very simple Python File Integrity Monitoring, or FIM,  script.  This project aims to facilitate the process of obtaining file hashes in the SHA-256 algorithm and compare them to a baseline, to detect new, modified and missing files in a specified monitored directory.
 
-This project supports basic security automation because file integrity monitoring is commonly used to detect unauthorized changes, suspicious file activity, malware behavior, and possible system tampering. Instead of manually checking files one by one, this tool automates the process and provides repeatable results.
+This project can be considered to support basic security automation as file integrity monitoring is widely used for detecting illegal modifications,  abnormal file activity, malware activity and system compromises.  It automates the file checking process which otherwise would need manually verifying files table by table.
 
 ## Features
 
