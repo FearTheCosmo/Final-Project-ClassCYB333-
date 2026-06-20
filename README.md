@@ -142,9 +142,9 @@ Review all detected changes before updating the baseline.
 
 ## Security Purpose
 
-File integrity monitoring is useful because attackers, malware, or unauthorized users may modify files after gaining access to a system. By comparing current file hashes to a trusted baseline, this tool can help detect suspicious changes.
+File integrity monitoring is often employed because the intruder, malware or other untrusted user may alter the file once they have gained access to the system.  It can compare file hashes to recognized good hashes,  helping to spot suspicious changes.
 
-This tool does not determine whether a file is malicious by itself. Instead, it identifies changes that should be reviewed. In a real cybersecurity environment, this type of automation could support auditing, incident response, malware detection, and compliance monitoring.
+This tool does not generate an indication of malware property of the file.  Rather, it reports change that needs to be examined. In a real security context, this sort of automation process could help auditing, incident response, malware detection and compliance enforcement.
 
 ## Limitations
 
